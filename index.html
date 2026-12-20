@@ -356,7 +356,7 @@
     <section class="panel">
       <div class="panel-header">
         Riwayat Pembaruan
-        <span>/greenhouse/sensors</span>
+        <span>/greenhouse-m13/sensors</span>
       </div>
       <table>
         <thead>
@@ -399,7 +399,7 @@
 
     const app = initializeApp(firebaseConfig);
     const db = getDatabase(app);
-    const sensorsRef = ref(db, "greenhouse/sensors");
+    const sensorsRef = ref(db, "greenhouse-m13/sensors");
 
     const connStatus = document.getElementById("connStatus");
     const connText = document.getElementById("connText");
